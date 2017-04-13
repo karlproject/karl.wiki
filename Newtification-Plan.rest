@@ -1,0 +1,19 @@
+Steps to newtify:
+
+1. Add newt to config.
+
+2. Add index-definitions to reproduce what we have now with the prototype (object_json).
+
+3. Deploy
+
+4. Run update script to convert old data::
+
+    newt-updater --redo postgresql://...
+
+5. Update existing views to use newt.
+
+5. deploy
+
+6. Stop running old updater.
+
+7. Remove object_json and associated indexes. 
